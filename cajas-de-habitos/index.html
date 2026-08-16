@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cajas de hábitos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">📦</span>
+      <h1>Cajas de hábitos</h1>
+    </div>
+    <div class="streak" id="streak">
+      <span class="streak-flame">🔥</span>
+      <span id="streak-count">0</span>
+      <span class="streak-label">días</span>
+    </div>
+  </header>
+
+  <form id="add-form" class="add-form">
+    <input id="add-input" type="text" placeholder="Añade un hábito o tarea… (ej. Beber agua)" autocomplete="off" required>
+    <button type="submit">Añadir caja</button>
+  </form>
+
+  <main class="board">
+    <section class="column" data-status="pendiente">
+      <h2>📥 Pendiente</h2>
+      <div class="drop-zone" id="col-pendiente"></div>
+    </section>
+    <section class="column" data-status="hoy">
+      <h2>☀️ Hoy</h2>
+      <div class="drop-zone" id="col-hoy"></div>
+    </section>
+    <section class="column" data-status="hecho">
+      <h2>✅ Hecho</h2>
+      <div class="drop-zone" id="col-hecho"></div>
+    </section>
+  </main>
+
+  <p class="hint">Arrastra las cajas entre columnas. Completa al menos una en "Hecho" cada día para mantener tu racha.</p>
+
+  <div id="confetti-layer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
